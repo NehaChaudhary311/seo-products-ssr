@@ -23,7 +23,9 @@ Server-side data fetching + React SSR so the page arrives with content already i
 
 ## Run locally
 
-> Note: this uses `fetch` on the server, so use **Node 18+**.
+> Notes:
+> - This uses `fetch` on the server, so use **Node 18+**.
+> - The server runs JSX via `@babel/register` (see `server.js` → `server.jsx`) and `.babelrc`.
 
 ```bash
 npm install
